@@ -37,7 +37,7 @@ public class CriarContaTestSteps {
 	@Dado("que acesso o link de criação de conta")
 	public void que_acesso_o_link_de_criação_de_conta() {
 		
-		WebElement link = driver.findElement(By.xpath("//*[@id=\"header\"]/div[2]/div/div/nav/div[1]/a"));
+		WebElement link = driver.findElement(By.cssSelector("a.login"));
 		
 		link.click();
 	}
